@@ -1,0 +1,6 @@
+swig
+gymnasium[box2d]
+torch
+numpy
+imageio
+imageio-ffmpeg
